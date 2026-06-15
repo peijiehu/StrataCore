@@ -1,0 +1,8 @@
+/.venv/
+/target/
+/data/db/
+/data/index/
+/data/bitmaps/
+__pycache__/
+*.pyc
+.DS_Store
